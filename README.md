@@ -1,6 +1,6 @@
 # FoodHub Data Analysis
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actiomlabs-eng/Foodhub_Data_Analysis/blob/main/notebooks/foodhub_data_analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tarunbl/Foodhub_Data_Analysis/blob/main/notebooks/foodhub_data_analysis.ipynb)
 
 Exploratory data analysis of an NYC food-delivery aggregator's order dataset, using Python (pandas, NumPy, Matplotlib, Seaborn) to surface restaurant demand patterns, cuisine popularity, delivery-time behavior, and revenue insights.
 
@@ -69,7 +69,7 @@ Pinned versions in [`requirements.txt`](requirements.txt).
 
 ```bash
 # 1. Clone
-git clone https://github.com/actiomlabs-eng/Foodhub_Data_Analysis.git
+git clone https://github.com/tarunbl/Foodhub_Data_Analysis.git
 cd Foodhub_Data_Analysis
 
 # 2. Create + activate a virtual environment (Python 3.11)
